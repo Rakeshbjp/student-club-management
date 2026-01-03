@@ -21,51 +21,57 @@ A comprehensive web application for managing student clubs, built with React and
 ## ✨ Features
 
 ### Authentication
+
 - **User Registration** - Create new accounts with email and password
 - **User Login** - Secure authentication using Firebase Auth
 - **Protected Routes** - Access control for authenticated users only
 - **Session Persistence** - Stay logged in across browser sessions
 
-### Dashboard
+### Dashboard Overview
+
 - **Statistics Overview** - View total members, events, and upcoming activities
 - **Recent Activity** - Quick glance at recent members and upcoming events
 - **Quick Navigation** - Easy access to all management features
 
 ### Member Management
+
 - **Add Members** - Register new club members with details (name, email, department, joining date)
 - **View Members** - List all members with search functionality
 - **Delete Members** - Remove members from the club
 - **Search & Filter** - Find members quickly using search
 
 ### Event Management
+
 - **Create Events** - Schedule new events with title, date, venue, and description
 - **View Events** - List all upcoming and past events
 - **Delete Events** - Remove events from the system
 - **Event Status** - Visual indicators for upcoming, today, and past events
 
 ### Attendance Tracking
+
 - **Mark Attendance** - Record member attendance for each event
 - **View Attendance** - See who attended specific events
 - **Attendance Count** - Track participation statistics
 
 ### Demo Mode
+
 - **Offline Testing** - Test the application without Firebase using localStorage
 - **Easy Toggle** - Switch between demo and production mode
 
 ## 🛠 Tech Stack
 
-| Technology | Purpose |
-|------------|---------|
-| **React 18** | Frontend framework |
-| **React Router v6** | Client-side routing |
-| **Firebase Auth** | User authentication |
-| **Cloud Firestore** | NoSQL database |
-| **React Icons** | Icon library |
-| **CSS3** | Styling |
+| Technology          | Purpose               |
+| ------------------- | --------------------- |
+| **React 18**        | Frontend framework    |
+| **React Router v6** | Client-side routing   |
+| **Firebase Auth**   | User authentication   |
+| **Cloud Firestore** | NoSQL database        |
+| **React Icons**     | Icon library          |
+| **CSS3**            | Styling               |
 
 ## 📁 Project Structure
 
-```
+```text
 student-club-manager/
 ├── public/
 │   └── index.html              # HTML template
@@ -107,12 +113,14 @@ student-club-manager/
 ### Steps
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/Rakeshbjp/student-club-management.git
    cd student-club-management
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
@@ -120,6 +128,7 @@ student-club-manager/
 3. **Configure Firebase** (see [Firebase Setup](#-firebase-setup) section)
 
 4. **Start the development server**
+
    ```bash
    npm start
    ```
@@ -228,13 +237,16 @@ service cloud.firestore {
 
 ## 📸 Screenshots
 
-### Dashboard
+### Main Dashboard
+
 - View statistics and quick overview of club activities
 
-### Members Page
+### Members Management Page
+
 - Manage club members with add/search/delete functionality
 
-### Events Page
+### Events Management Page
+
 - Create and manage events with attendance tracking
 
 ## 📚 API Reference
@@ -242,6 +254,7 @@ service cloud.firestore {
 ### Firestore Collections
 
 #### Members Collection
+
 ```javascript
 {
   id: string,           // Auto-generated document ID
@@ -255,6 +268,7 @@ service cloud.firestore {
 ```
 
 #### Events Collection
+
 ```javascript
 {
   id: string,           // Auto-generated document ID
@@ -280,11 +294,11 @@ Contributions are welcome! Please follow these steps:
 
 ## 📝 Scripts
 
-| Script | Description |
-|--------|-------------|
-| `npm start` | Start development server |
-| `npm build` | Create production build |
-| `npm test` | Run tests |
+| Script      | Description                 |
+| ----------- | --------------------------- |
+| `npm start` | Start development server    |
+| `npm build` | Create production build     |
+| `npm test`  | Run tests                   |
 | `npm eject` | Eject from Create React App |
 
 ## 📄 License
@@ -293,7 +307,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Rakesh**
+### Rakesh
 
 - GitHub: [@Rakeshbjp](https://github.com/Rakeshbjp)
 
